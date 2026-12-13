@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arcloom-documents"
+version = "0.1.0"
+description = "Local document retrieval and an evidence-aware ArcLoom profile."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "arcloom>=0.1,<0.2",
+    "arcloom-single-tool>=0.1,<0.2",
+]
+
+[project.entry-points."arcloom.profiles"]
+documents = "arcloom_documents:DOCUMENT_PROFILE"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["arcloom_documents"]
