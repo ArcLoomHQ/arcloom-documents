@@ -11,4 +11,4 @@ python -m pip install ../arcloom ../arcloom-single-tool .
 python -m unittest discover -s tests -v
 ```
 
-[ArcLoom 核心](https://github.com/LittleBlacky/arcloom)
+[ArcLoom 核心](https://github.com/ArcLoomHQ/arcloom)
